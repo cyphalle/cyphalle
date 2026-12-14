@@ -7,12 +7,12 @@ AI-native CPTO. I run product and engineering at [Darwin](https://darwindata.ai)
 <!-- numbers:start -->
 | Last 30 days | |
 |---|---|
-| Pull requests from my account, most written with agents | 567 |
-| Merged | 543 (96%) |
-| Contributions, last 12 months | 16,785 |
+| Pull requests from my account, most written with agents | 746 |
+| Merged | 673 (90%) |
+| Contributions, last 12 months | 17,871 |
 | People on product and tech | 5 |
 
-<sub>Updated 2026-12-07.</sub>
+<sub>Updated 2026-12-14.</sub>
 <!-- numbers:end -->
 
 Most of this work lives in private repositories. The method behind it is public.
